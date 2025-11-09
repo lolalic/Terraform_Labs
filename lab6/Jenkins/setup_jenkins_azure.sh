@@ -2,7 +2,8 @@
 
 set -e  # Exit if any command fails
 
-JENKINS_VERSION="2.479.3"  # Change this to the version you need
+JENKINS_VERSION="2.528.1"  # Change this to the version you need
+#JENKINS_VERSION="2.479.3"  # Change this to the version you need
 
 echo "Updating system and installing OpenJDK 17..."
 sudo apt-get update && sudo apt-get upgrade -y
