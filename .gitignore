@@ -1,0 +1,12 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# 如果你不想提交锁文件就取消下面行前面的注释（一般建议提交锁文件）
+# .terraform.lock.hcl
