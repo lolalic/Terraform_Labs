@@ -10,3 +10,15 @@ override.tf.json
 *_override.tf.json
 # 如果你不想提交锁文件就取消下面行前面的注释（一般建议提交锁文件）
 # .terraform.lock.hcl
+# Terraform artifacts
+**/.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+# 建议保留锁文件提交，以锁定 provider 版本
+# .terraform.lock.hcl
