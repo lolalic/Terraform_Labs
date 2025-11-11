@@ -9,13 +9,13 @@ terraform {
 
 provider "azurerm" {
   features {}
-  subscription_id = "<your subscription id here>"
+  subscription_id = "421e3edb-29fc-45eb-9b4d-20525c4bb085"
 }
 
 # Resource Group
 resource "azurerm_resource_group" "example" {
-  name     = "RG1"
-  location = "northeurope"
+  name  = var.resource_group_name
+  location = var.location
 }
 
 output "workspace_name" {

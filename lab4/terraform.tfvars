@@ -1,2 +1,2 @@
-#resource_group_name = "RG2"
-#location            = "westus"
+resource_group_name = "RG2"
+location            = "westus"
